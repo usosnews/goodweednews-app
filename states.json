@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-05",
-  "updated_at": "2026-11-05T00:00:00Z",
+  "version": "2026-11-24",
+  "updated_at": "2026-11-24T00:00:00Z",
   "states": [
     {
       "name": "Alaska",
@@ -145,7 +145,7 @@
       "possess": "1.5 oz on person · 5 oz at home",
       "home": "3 mature + 3 immature per adult · INDOOR ONLY · outdoor = felony",
       "purchase": "0.5 oz flower per transaction",
-      "tax": "~18% total (state excise + sales)",
+      "tax": "~20% total (10.75% excise + 6.35% sales + 3% municipal)",
       "dui": "No per se limit — officer discretion + blood test",
       "lounge": false,
       "delivery": true,
@@ -172,6 +172,10 @@
         {
           "t": "info",
           "s": "Purchase limit is lower (0.5 oz/transaction) than most rec states."
+        },
+        {
+          "t": "info",
+          "s": "Oct 1, 2026: a flat 10.75% excise replaced the old THC-potency tax, and the 70% cap on concentrate potency was removed."
         },
         {
           "t": "neutral",
@@ -409,7 +413,7 @@
       "possess": "2 oz flower · 8g concentrate · 800mg THC edibles",
       "home": "8 plants per household · max 4 flowering",
       "purchase": "Per product category limits",
-      "tax": "10% cannabis tax + local taxes",
+      "tax": "15% gross receipts tax + state/local sales tax",
       "dui": "No per se limit — officer discretion",
       "lounge": false,
       "delivery": false,
@@ -566,7 +570,7 @@
       "possess": "2 oz flower · 16g concentrate · 800mg edibles",
       "home": "6 plants per adult · max 12/household",
       "purchase": "2 oz flower per visit",
-      "tax": "12% cannabis excise tax",
+      "tax": "14% cannabis excise tax (rises 1%/yr to 18% by 2030)",
       "dui": "No per se limit — officer discretion",
       "lounge": true,
       "delivery": true,
@@ -674,7 +678,7 @@
         },
         {
           "t": "info",
-          "s": "Dispensary count capped statewide at 400. A referendum effort (Ohioans for Cannabis Choice) is collecting signatures to put portions of SB 56 before voters in November 2026."
+          "s": "Dispensary count capped statewide at 400. A 2026 effort by Ohioans for Cannabis Choice to put parts of SB 56 to a repeal vote failed to qualify for the ballot (suspended March 2026)."
         },
         {
           "t": "warn",
@@ -777,7 +781,7 @@
       "name": "Virginia",
       "status": "recreational",
       "age": 21,
-      "possess": "1 oz in public (over 1 oz = civil fine, over 4 oz = criminal)",
+      "possess": "2 oz in public (over 2 oz = civil fine, over 4 oz = criminal)",
       "home": "4 plants per household",
       "purchase": "No recreational retail yet — sales begin July 1, 2027",
       "tax": "Retail tax structure pending — set by HB 30 (2026) for July 2027 launch",
@@ -802,7 +806,7 @@
         },
         {
           "t": "info",
-          "s": "HB 30 enacted June 29, 2026 — retail sales begin July 1, 2027; CCA must adopt regulations by Feb 1, 2027."
+          "s": "HB 30 enacted June 29, 2026 — public possession limit doubled to 2 oz on July 1, 2026; retail sales begin July 1, 2027; CCA must adopt regulations by Feb 1, 2027."
         },
         {
           "t": "ok",
