@@ -79,10 +79,13 @@
     margin: 0 18px 0; padding: 10px 13px;
     background: rgba(200,168,75,0.08); border: 0.5px solid rgba(200,168,75,0.25);
     border-radius: 10px; display: flex; gap: 9px; align-items: flex-start;
-    font-size: 11.5px; color: rgba(200,168,75,0.85); line-height: 1.5;
+    font-size: 13px; color: rgba(200,168,75,0.92); line-height: 1.55;
   }
   .fed-banner svg { flex-shrink: 0; margin-top: 1px; }
   .fed-banner strong { color: var(--mustard); }
+  .fed-banner details { margin-top: 8px; }
+  .fed-banner summary { cursor: pointer; font-weight: 600; color: var(--mustard); text-decoration: underline; padding: 4px 0; }
+  .fed-banner details p { margin: 6px 0 0; }
 
   /* ── CONTROLS ── */
   .controls { padding: 14px 18px 10px; }
@@ -524,7 +527,16 @@ async function loadData() {
       strong.textContent = b.lead;
       bannerEl.textContent = '';
       bannerEl.appendChild(strong);
-      bannerEl.appendChild(document.createTextNode(' ' + b.body));
+      bannerEl.appendChild(document.createTextNode(' ' + (b.summary || b.body)));
+      if (b.summary) {
+        const details = document.createElement('details');
+        const toggle = document.createElement('summary');
+        toggle.textContent = 'Full details';
+        const full = document.createElement('p');
+        full.textContent = b.body;
+        details.append(toggle, full);
+        bannerEl.appendChild(details);
+      }
     }
   } catch(e) {
     const bannerEl = document.getElementById('fed-banner-text');
